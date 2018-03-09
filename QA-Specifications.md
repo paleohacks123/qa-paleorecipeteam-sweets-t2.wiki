@@ -1,4 +1,4 @@
-Where to report issues: https://github.com/paleohacks123/qa-paleorecipeteam-sweets-t1/issues
+Where to report issues: https://github.com/paleohacks123/qa-paleorecipeteam-sweets-t2/issues
 
 Please use all major browser sets. (https://www.w3counter.com/globalstats.php) No need to make a spreadsheet, please include all reporting within Repository. Include Steps to Reproduce, Expected Result, Severity, & Environment.
 
